@@ -4,3 +4,8 @@ apache-tomcat-*/logs/
 apache-tomcat-*/temp/
 apache-tomcat-*/work/
 
+
+# 编译产物（2026-12-11 审查：156 个 .class、82 个 jar、22 个 >1MB 文件已进仓库）
+*.class
+*.war
+
