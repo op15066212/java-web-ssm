@@ -1,0 +1,6 @@
+
+# Tomcat 发行包与运行时目录（2026-12-11 审查：进仓库 792 个文件，含 temp 空文件）
+apache-tomcat-*/logs/
+apache-tomcat-*/temp/
+apache-tomcat-*/work/
+
